@@ -9,6 +9,8 @@ El usuario podrá leer las instrucciones y realizar la acción necesaria para re
 El usuario puede registrarse en la página web introduciendo sus datos: nombre, email y contraseña.
 * ### Login:
 El usuario puede acceder a la página mediante la introducción del email y la contraseña.
+* ### Faqs:
+Sección para poder resolver las dudas que le puedan surgir al usuario.
 
 
 
@@ -30,7 +32,7 @@ Utilizaré como API : The Movie Database
 La arquitectura de la página estaría compuesta por:
 index.html
 
-home.html, login.html, signup.html.
+home.html, login.html, signup.html, Faqs.html.
 style.css, burgermenu.css.
 login.js, signup.js, database.js, validator.js, user.js.
 
