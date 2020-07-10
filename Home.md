@@ -26,8 +26,11 @@ El usuario puede acceder a la página mediante la introducción del email y la c
 Adjunto enlace del tablero de trabajo: https://trello.com/b/gyfbBpib
 
 La arquitectura de la página estaría compuesta por:
-index.HTML
-login.htmls
+index.html
+home.html, login.html, signup.html.
+style.css, burgermenu.css.
+Login.js, signup.js, database.js, validator.js, user.js.
+
 
 
 
