@@ -15,8 +15,6 @@ El usuario puede acceder a la página mediante la introducción del email y la c
 ![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594387484/Bocetos_2_alej8k.jpg)
 ![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594387524/5-Mobile-first_btrvoi.png)
 
-
-
 ![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594386863/Bocetos1_avihay.jpg)
 ![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594387520/1-Homepage_ikrhmm.png)
 
@@ -24,6 +22,13 @@ El usuario puede acceder a la página mediante la introducción del email y la c
 ![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594387521/2-Result_itmtuc.png)
 
 
-Adjunto enlace del tablero de trabajo:
+Adjunto enlace del tablero de trabajo: https://trello.com/b/gyfbBpib
+
+La arquitectura de la página estaría compuesta por:
+index.HTML
+login.htmls
+
+
+
 
 
