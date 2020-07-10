@@ -29,7 +29,7 @@ Adjunto enlace del tablero de trabajo: https://trello.com/b/gyfbBpib
 
 Utilizaré como API : The Movie Database
 
-La arquitectura de la página estaría compuesta por:
+La estructura de la página estaría compuesta por:
 index.html
 
 home.html, login.html, signup.html, Faqs.html.
