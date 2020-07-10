@@ -12,7 +12,8 @@ El usuario puede acceder a la página mediante la introducción del email y la c
 
 
 
-![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594387484/Bocetos_2_alej8k.jpg)
+![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594387484/Bocetos_2_alej8k.jpg) ![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594387524/5-Mobile-first_btrvoi.png)
+
 ![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594387524/5-Mobile-first_btrvoi.png)
 
 ![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594386863/Bocetos1_avihay.jpg)
