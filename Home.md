@@ -24,6 +24,6 @@ El usuario puede acceder a la página mediante la introducción del email y la c
 ![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594387521/2-Result_itmtuc.png)
 
 
-
+Adjunto enlace del tablero de trabajo:
 
 
