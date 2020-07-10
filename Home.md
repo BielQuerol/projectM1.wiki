@@ -25,11 +25,23 @@ El usuario puede acceder a la página mediante la introducción del email y la c
 
 Adjunto enlace del tablero de trabajo: https://trello.com/b/gyfbBpib
 
+Utilizaré como API : The Movie Database
+
+
+
+
+
 La arquitectura de la página estaría compuesta por:
 index.html
+
 home.html, login.html, signup.html.
 style.css, burgermenu.css.
-Login.js, signup.js, database.js, validator.js, user.js.
+login.js, signup.js, database.js, validator.js, user.js.
+
+En un futuro es posible ampliar los estados de ánimo para ofrecer más opciones a los usuarios.
+
+
+
 
 
 
