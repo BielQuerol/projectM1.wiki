@@ -27,10 +27,6 @@ Adjunto enlace del tablero de trabajo: https://trello.com/b/gyfbBpib
 
 Utilizaré como API : The Movie Database
 
-
-
-
-
 La arquitectura de la página estaría compuesta por:
 index.html
 
@@ -39,6 +35,8 @@ style.css, burgermenu.css.
 login.js, signup.js, database.js, validator.js, user.js.
 
 En un futuro es posible ampliar los estados de ánimo para ofrecer más opciones a los usuarios.
+
+![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_281/v1594389479/logo2_j0kgyp.jpg)
 
 
 
