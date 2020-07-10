@@ -1,8 +1,7 @@
 # LET'S MOViE
 LET'S MOViE es una página web donde se recomienda una película al usuario según el estado de ánimo en el que se encuentre. 
 
-Funciona de la siguiente manera:
-El usuario al acceder a la homepage puede escoger entre distintos estados de ánimo que se reflejan en la web. Haciendo click sobre cada imagen se le recomendará una película para que su estado de ánimo cambie.
+El usuario al acceder a la home puede escoger entre distintos estados de ánimo que se reflejan en la web. Haciendo click sobre cada imagen se le recomendará una película para que su estado de ánimo cambie.
 La página web estará formada por distintas páginas a las que se accederá mediante una barra de navegación arriba a la derecha. 
 * ### Home: 
 El usuario podrá leer las instrucciones y realizar la acción necesaria para recibir la recomendación. 
@@ -12,7 +11,19 @@ El usuario puede registrarse en la página web introduciendo sus datos: nombre, 
 El usuario puede acceder a la página mediante la introducción del email y la contraseña.
 
 
-![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594386863/Bocetos1_avihay.jpg)
+
 ![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594387484/Bocetos_2_alej8k.jpg)
+![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594387524/5-Mobile-first_btrvoi.png)
+
+
+
+![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594386863/Bocetos1_avihay.jpg)
+![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594387520/1-Homepage_ikrhmm.png)
+
 ![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594387497/bocetos3_nshjqe.jpg)
+![](https://res.cloudinary.com/dxwfwzzql/image/upload/c_scale,h_468/v1594387521/2-Result_itmtuc.png)
+
+
+
+
 
